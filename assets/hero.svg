@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Архитектурный пейзаж на закате">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6473"/>
+      <stop offset="0.42" stop-color="#8b8079"/>
+      <stop offset="0.66" stop-color="#d6a06a"/>
+      <stop offset="0.82" stop-color="#f0c886"/>
+      <stop offset="1" stop-color="#e8b878"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.26" cy="0.74" r="0.5">
+      <stop offset="0" stop-color="#fff1d6" stop-opacity="0.95"/>
+      <stop offset="0.3" stop-color="#fbd79b" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fbd79b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2a2b"/>
+      <stop offset="1" stop-color="#171618"/>
+    </linearGradient>
+    <linearGradient id="bld" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#33312f"/>
+      <stop offset="1" stop-color="#141315"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a0"/>
+      <stop offset="1" stop-color="#cf8047"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Небо и солнце -->
+  <rect width="1536" height="1024" fill="url(#sky)"/>
+  <rect width="1536" height="1024" fill="url(#sun)"/>
+
+  <!-- Слои гор -->
+  <path d="M0 612 L150 560 L320 600 L470 540 L640 596 L760 560 L900 604 L1080 556 L1280 600 L1536 566 L1536 720 L0 720 Z" fill="#6f6f7a" opacity="0.45"/>
+  <path d="M0 660 L180 612 L360 656 L520 604 L700 660 L880 612 L1060 662 L1260 616 L1460 660 L1536 640 L1536 760 L0 760 Z" fill="#54545f" opacity="0.55"/>
+  <path d="M0 706 L220 664 L430 708 L640 660 L860 712 L1080 668 L1320 712 L1536 686 L1536 820 L0 820 Z" fill="#3c3c46" opacity="0.7"/>
+
+  <!-- Передний план / вода -->
+  <rect y="700" width="1536" height="324" fill="url(#ground)"/>
+  <ellipse cx="430" cy="742" rx="360" ry="26" fill="#f3cf93" opacity="0.18"/>
+
+  <!-- Изогнутая бетонная масса справа -->
+  <path d="M1536 0 L1536 1024 L980 1024 C1040 760 1120 470 1200 250 C1250 110 1330 30 1440 0 Z" fill="url(#bld)"/>
+  <path d="M1110 1024 C1168 770 1244 500 1316 300 C1356 188 1416 96 1496 40" fill="none" stroke="url(#led)" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <path d="M1066 1024 C1120 792 1192 540 1262 344" fill="none" stroke="url(#led)" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Ступени с подсветкой -->
+  <path d="M980 1024 C1010 956 1052 900 1110 880 L1180 880 C1120 906 1078 962 1052 1024 Z" fill="#201f21"/>
+  <path d="M1052 1010 C1080 956 1118 912 1170 894" fill="none" stroke="url(#led)" stroke-width="3" opacity="0.85"/>
+</svg>
