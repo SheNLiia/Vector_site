@@ -139,35 +139,7 @@ if (loader) {
   handleEntryHash(150);
 }
 
-/* ============================================================
-   HeroCard — мини-карусель услуг (только на главной)
-   ============================================================ */
-(function heroCarousel() {
-  const slidesWrap = document.getElementById('hcSlides');
-  const dotsWrap = document.getElementById('hcDots');
-  const prevBtn = document.getElementById('hcPrev');
-  const nextBtn = document.getElementById('hcNext');
-  if (!slidesWrap || !dotsWrap || !prevBtn || !nextBtn) return;
-  const slides = Array.from(slidesWrap.children);
-  const dots = Array.from(dotsWrap.children);
-  let cur = 0, timer = null;
-
-  function goTo(idx) {
-    const prev = cur;
-    cur = (idx + slides.length) % slides.length;
-    slides.forEach((s, i) => { s.dataset.state = i === cur ? 'active' : (i === prev ? 'exit' : 'enter'); });
-    dots.forEach((d, i) => d.classList.toggle('is-active', i === cur));
-  }
-  function startAuto() { stopAuto(); timer = setInterval(() => goTo(cur + 1), 3500); }
-  function stopAuto() { if (timer) clearInterval(timer); }
-
-  nextBtn.addEventListener('click', () => { goTo(cur + 1); startAuto(); });
-  prevBtn.addEventListener('click', () => { goTo(cur - 1); startAuto(); });
-  [prevBtn, nextBtn].forEach((b) => b.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); b.click(); }
-  }));
-  if (!reduceMotion) startAuto();
-})();
+/* HeroCard теперь статичная карточка (заголовок + описание), JS не требуется. */
 
 /* ============================================================
    Живые локальные часы
